@@ -12,6 +12,8 @@ I bring a background in frontend engineering and technical mentoring to applied 
 
 - [Limits Widget](https://github.com/DmitriyRud/limits-widget) — monitor coding subscription limits on macOS. [Swift tests](https://github.com/DmitriyRud/limits-widget/tree/main/Tests/LimitsCoreTests) · [Release](https://github.com/DmitriyRud/limits-widget/releases)
 
+- [Dispatch for T3 Code](https://github.com/DmitriyRud/dispatch-t3) — an MCP server that recommends the provider, model and minimal reasoning effort per task using benchmarks, cost, quotas and Bayesian learning. [Architecture](https://github.com/DmitriyRud/dispatch-t3/blob/main/docs/ARCHITECTURE.md) · [Engineering evidence](https://github.com/DmitriyRud/dispatch-t3/blob/main/docs/engineering-evidence.md)
+
 ## How to explore
 
 Start with Space Mission in deterministic Demo Mode. Switch to Ollama for live inference. In Deep Game Studio, compare replay with a new run.
