@@ -4,6 +4,12 @@
 
 I bring a background in frontend engineering and technical mentoring to applied AI. I build tools that make agent decisions visible and testable.
 
+## Methodgrain
+
+I build [Methodgrain](https://methodgrain.dev/), an independent engineering lab focused on practical AI systems and developer tools.
+
+Explore [Frugal Harness](https://methodgrain.dev/projects/frugal-harness/) and [Dispatch for T3 Code](https://methodgrain.dev/projects/dispatch-for-t3-code/).
+
 ## Applied AI projects
 
 - [Dispatch for T3 Code](https://github.com/DmitriyRud/dispatch-t3) — an MCP server that recommends the provider, model and minimal reasoning effort per task using benchmarks, cost, quotas and Bayesian learning. [Architecture](https://github.com/DmitriyRud/dispatch-t3/blob/main/docs/ARCHITECTURE.md) · [Engineering evidence](https://github.com/DmitriyRud/dispatch-t3/blob/main/docs/engineering-evidence.md)
@@ -19,4 +25,4 @@ I bring a background in frontend engineering and technical mentoring to applied 
 
 React · TypeScript · Node.js · Python · Swift
 
-[Website](https://dmitriyrud.github.io/) · [LinkedIn](https://www.linkedin.com/in/dmitriyrudakov/)
+[Personal website](https://dmitriyrud.github.io/) · [LinkedIn](https://www.linkedin.com/in/dmitriyrudakov/)
